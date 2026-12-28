@@ -98,7 +98,7 @@ class ElegantlyMediaFileAttachmentProvider implements FileAttachmentProvider
     {
         return $this->getExistingModel() /** @phpstan-ignore method.notFound */
             ->addMedia(
-                file: $file->getRealPath(),
+                file: $file,
                 collectionName: $this->getCollectionName(),
                 disk: $this->attribute->getFileAttachmentsDiskName(),
                 name: (string) Str::ulid()

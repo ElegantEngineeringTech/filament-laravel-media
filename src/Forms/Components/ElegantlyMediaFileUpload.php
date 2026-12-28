@@ -118,7 +118,7 @@ class ElegantlyMediaFileUpload extends FileUpload
             }
 
             $media = $record->addMedia(
-                file: $file->getRealPath(),
+                file: $file,
                 collectionName: $component->getCollectionName(),
                 collectionGroup: $component->getGroupName(),
                 name: $component->getMediaName($file),
@@ -177,7 +177,7 @@ class ElegantlyMediaFileUpload extends FileUpload
     /**
      * @param  array<string, mixed> | Closure | null  $metadata
      */
-    public function metdata(array|Closure|null $metadata): static
+    public function metadata(array|Closure|null $metadata): static
     {
         $this->metadata = $metadata;
 
